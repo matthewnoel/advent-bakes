@@ -1,0 +1,106 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+	import {
+		getCurrentDate,
+		isToday,
+		isAfterToday,
+		rowColToDay,
+		isCurrentlyChristmasForYear,
+		getDaysUntilMenuStart
+	} from '$lib/utils';
+
+	let { year }: { year: number } = $props();
+
+	const date = getCurrentDate();
+	const daysLeft = $derived(getDaysUntilMenuStart(date, year));
+
+	const getTdStyles = (currentDate: Date, year: number, row: number, col: number) => {
+		const styles: string[] = [];
+
+		if (isToday(currentDate, year, row, col)) {
+			styles.push('border-color: red;');
+		}
+
+		if (isAfterToday(currentDate, year, row, col)) {
+			styles.push('background-color: snow;');
+		}
+
+		return styles.join(' ');
+	};
+
+	const getAnchorStyles = (currentDate: Date, year: number, row: number, col: number) => {
+		const styles: string[] = [];
+
+		if (isToday(currentDate, year, row, col)) {
+			styles.push('color: red;');
+		}
+
+		if (isAfterToday(currentDate, year, row, col)) {
+			styles.push('color: grey;');
+		}
+
+		return styles.join(' ');
+	};
+</script>
+
+<h1>Advent Bakes</h1>
+<h2>{year}</h2>
+
+{#if daysLeft > 0}
+	<p id="days-left">
+		{daysLeft === 1 ? `'Twas the night before...` : `${daysLeft} days until baking...`}
+	</p>
+{/if}
+
+<table>
+	<tbody>
+		{#each Array(4) as _, rowIndex (`r${rowIndex}`)}
+			<tr>
+				{#each Array(6) as _, colIndex (`c${colIndex}`)}
+					<td style={getTdStyles(date, year, rowIndex, colIndex)}>
+						<a
+							href={resolve(`/${year}/day/${rowColToDay(rowIndex, colIndex)}`)}
+							style={getAnchorStyles(date, year, rowIndex, colIndex)}
+							>{rowColToDay(rowIndex, colIndex)}</a
+						>
+					</td>
+				{/each}
+			</tr>
+		{/each}
+	</tbody>
+</table>
+
+{#if isCurrentlyChristmasForYear(date, year)}
+	<div id="xmas-message">
+		<h3>Merry Christmas!</h3>
+		<p>Don't bake anything today</p>
+	</div>
+{/if}
+
+<style>
+	h1 {
+		text-align: center;
+		margin: auto 0 0 0;
+	}
+	h2 {
+		text-align: center;
+		font-size: 1rem;
+		margin: 0 0 1rem 0;
+	}
+	#days-left {
+		text-align: center;
+	}
+	table {
+		margin: auto;
+		border: 1px solid black;
+		padding: 0.1rem;
+	}
+	td {
+		border: 1px solid black;
+		padding: 0.5rem;
+		text-align: center;
+	}
+	#xmas-message {
+		text-align: center;
+	}
+</style>

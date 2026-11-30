@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import type { EntryGenerator, PageLoad } from './$types';
+import type { PageLoad } from './$types';
 import { AllMenus } from '$lib/menus';
 import type { Recipe } from '$lib/recipes/types';
 
@@ -18,8 +18,3 @@ export const load: PageLoad = ({ params }) => {
 		...recipe
 	};
 };
-
-export const entries: EntryGenerator = () =>
-	Object.entries(AllMenus).flatMap(([year, menu]) =>
-		Object.keys(menu).map((slug) => ({ year, slug }))
-	);

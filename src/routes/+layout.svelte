@@ -28,6 +28,8 @@
 	<nav>
 		{#if page.route.id !== '/'}
 			<a href={resolve('/')}>Home</a>
+		{:else}
+			<a href={resolve('/years')}>Previous Years</a>
 		{/if}
 		<a href="https://github.com/matthewnoel/advent-bakes">Source Code</a>
 	</nav>
@@ -43,8 +45,5 @@
 		display: flex;
 		flex-direction: row;
 		justify-content: space-between;
-	}
-	nav > a:only-child {
-		margin: 0 auto;
 	}
 </style>
