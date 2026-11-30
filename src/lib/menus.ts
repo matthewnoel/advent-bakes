@@ -113,3 +113,9 @@ export const AllMenus: Record<number, Menu> = {
 	2025: Menu2025,
 	2026: Menu2026
 };
+
+export const MenuYears = Object.keys(AllMenus)
+	.map(Number)
+	.sort((a, b) => b - a);
+
+export const CurrentMenuYear = MenuYears[0];

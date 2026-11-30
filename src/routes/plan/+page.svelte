@@ -1,8 +1,5 @@
 <script lang="ts">
-	import { AllMenus } from '$lib/menus';
-	const year = Object.keys(AllMenus)
-		.map(Number)
-		.sort((a, b) => b - a)[0];
+	import { AllMenus, CurrentMenuYear as year } from '$lib/menus';
 </script>
 
 <h1>Plan View</h1>
