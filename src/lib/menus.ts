@@ -23,6 +23,7 @@ import { CandyCaneCookies } from './recipes/CandyCaneCookies';
 import { RudolphCookies } from './recipes/RudolphCookies';
 import { MonsterCookies } from './recipes/MonsterCookies';
 import { PeanutButterBlossomCookies } from './recipes/PeanutButterBlossomCookies';
+import { ToBeDecided } from './recipes/ToBeDecided';
 
 export type Menu = {
 	[key in
@@ -81,6 +82,34 @@ const Menu2025: Menu = {
 	'24': RudolphCookies
 };
 
+const Menu2026: Menu = {
+	'1': ChocolateChipCookies,
+	'2': PeanutButterCookies,
+	'3': MaltedMilkChocolateCookies,
+	'4': DoubleChocolateChewies,
+	'5': CandyCaneCookies,
+	'6': MintMeringueWreaths,
+	'7': ToBeDecided,
+	'8': ToBeDecided,
+	'9': ToBeDecided,
+	'10': ToBeDecided,
+	'11': ToBeDecided,
+	'12': ToBeDecided,
+	'13': ToBeDecided,
+	'14': ToBeDecided,
+	'15': ToBeDecided,
+	'16': ToBeDecided,
+	'17': ToBeDecided,
+	'18': ToBeDecided,
+	'19': ToBeDecided,
+	'20': ToBeDecided,
+	'21': ToBeDecided,
+	'22': ToBeDecided,
+	'23': ToBeDecided,
+	'24': ToBeDecided
+};
+
 export const AllMenus: Record<number, Menu> = {
-	2025: Menu2025
+	2025: Menu2025,
+	2026: Menu2026
 };
