@@ -82,14 +82,13 @@ const Menu2025: Menu = {
 	'24': RudolphCookies
 };
 
-// TODO: fill in once the 2026 cookie order is decided
 const Menu2026: Menu = {
-	'1': ToBeDecided,
-	'2': ToBeDecided,
-	'3': ToBeDecided,
-	'4': ToBeDecided,
-	'5': ToBeDecided,
-	'6': ToBeDecided,
+	'1': ChocolateChipCookies,
+	'2': PeanutButterCookies,
+	'3': MaltedMilkChocolateCookies,
+	'4': DoubleChocolateChewies,
+	'5': CandyCaneCookies,
+	'6': MintMeringueWreaths,
 	'7': ToBeDecided,
 	'8': ToBeDecided,
 	'9': ToBeDecided,
