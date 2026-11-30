@@ -21,7 +21,7 @@
 		text-align: center;
 	}
 	ul {
-		list-style: none;
+		list-style-position: inside;
 		padding: 0;
 		text-align: center;
 	}
