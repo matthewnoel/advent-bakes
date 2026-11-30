@@ -29,7 +29,7 @@
 		{#if page.route.id !== '/'}
 			<a href={resolve('/')}>Home</a>
 		{:else}
-			<a href={resolve('/years')}>All Years</a>
+			<a href={resolve('/years')}>Previous Years</a>
 		{/if}
 		<a href="https://github.com/matthewnoel/advent-bakes">Source Code</a>
 	</nav>
