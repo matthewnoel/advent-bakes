@@ -4,9 +4,6 @@
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
 	import { pwaInfo } from 'virtual:pwa-info';
-	import { MenuYears, CurrentMenuYear } from '$lib/menus';
-
-	const pastYears = MenuYears.filter((year) => year !== CurrentMenuYear);
 
 	onMount(async () => {
 		if (pwaInfo) {
@@ -31,14 +28,8 @@
 	<nav>
 		{#if page.route.id !== '/'}
 			<a href={resolve('/')}>Home</a>
-		{:else if pastYears.length > 0}
-			<span>
-				Past years:
-				{#each pastYears as year, i (year)}
-					{#if i > 0},{/if}
-					<a href={resolve(`/${year}`)}>{year}</a>
-				{/each}
-			</span>
+		{:else}
+			<a href={resolve('/years')}>All Years</a>
 		{/if}
 		<a href="https://github.com/matthewnoel/advent-bakes">Source Code</a>
 	</nav>
@@ -54,8 +45,5 @@
 		display: flex;
 		flex-direction: row;
 		justify-content: space-between;
-	}
-	nav > :only-child {
-		margin: 0 auto;
 	}
 </style>
