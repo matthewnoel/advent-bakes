@@ -11,7 +11,7 @@
 
 	let { year }: { year: number } = $props();
 
-	const date = getCurrentDate(/* new Date(2025, 11, 5) */);
+	const date = getCurrentDate();
 	const daysLeft = $derived(getDaysUntilMenuStart(date, year));
 
 	const getTdStyles = (currentDate: Date, year: number, row: number, col: number) => {
