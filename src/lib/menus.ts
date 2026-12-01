@@ -23,6 +23,7 @@ import { CandyCaneCookies } from './recipes/CandyCaneCookies';
 import { RudolphCookies } from './recipes/RudolphCookies';
 import { MonsterCookies } from './recipes/MonsterCookies';
 import { PeanutButterBlossomCookies } from './recipes/PeanutButterBlossomCookies';
+import { PeppermintChipCookies } from './recipes/PeppermintChipCookies';
 import { ToBeDecided } from './recipes/ToBeDecided';
 
 export type Menu = {
@@ -83,7 +84,7 @@ const Menu2025: Menu = {
 };
 
 const Menu2026: Menu = {
-	'1': ToBeDecided,
+	'1': PeppermintChipCookies,
 	'2': PeanutButterCookies,
 	'3': MaltedMilkChocolateCookies,
 	'4': DoubleChocolateChewies,
