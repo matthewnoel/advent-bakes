@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 export const CrinkleCookies: Recipe = {
@@ -6,41 +7,49 @@ export const CrinkleCookies: Recipe = {
 		{
 			type: 'mass',
 			value: 'unsweetened baking chocolate',
+			item: Item.BakingChocolate,
 			grams: 115
 		},
 		{
 			type: 'mass',
 			value: 'unsalted butter',
+			item: Item.Butter,
 			grams: 55
 		},
 		{
 			type: 'mass',
 			value: 'all purpose flour',
+			item: Item.AllPurposeFlour,
 			grams: 280
 		},
 		{
 			type: 'mass',
 			value: 'sugar',
+			item: Item.Sugar,
 			grams: 400
 		},
 		{
 			type: 'countable',
 			value: 'eggs',
+			item: Item.Egg,
 			quantity: 4
 		},
 		{
 			type: 'mass',
 			value: 'baking powder',
+			item: Item.BakingPowder,
 			grams: 7
 		},
 		{
 			type: 'volume',
 			value: 'ground cinnamon',
+			item: Item.Cinnamon,
 			milliliters: 1
 		},
 		{
 			type: 'mass',
 			value: 'sifted powdered sugar',
+			item: Item.PowderedSugar,
 			grams: 115
 		}
 	],

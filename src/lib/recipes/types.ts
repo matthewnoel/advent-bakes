@@ -1,6 +1,20 @@
+import type { Item } from './ingredients';
+
 export enum Sources {
 	GrandmaCarol = 'Grandma Carol',
 	CookieAdventBook = 'ISBN 978-1-4521-5566-1'
+}
+
+export enum Allergen {
+	Milk = 'Milk',
+	Eggs = 'Eggs',
+	Wheat = 'Wheat',
+	Soy = 'Soy',
+	Peanuts = 'Peanuts',
+	TreeNuts = 'Tree Nuts',
+	Sesame = 'Sesame',
+	Fish = 'Fish',
+	Shellfish = 'Shellfish'
 }
 
 type RecipeSource = {
@@ -20,18 +34,21 @@ export type Recipe = {
 export type Mass = {
 	type: 'mass';
 	value: string;
+	item: Item;
 	grams: number;
 };
 
 export type Volume = {
 	type: 'volume';
 	value: string;
+	item: Item;
 	milliliters: number;
 };
 
 export type Countable = {
 	type: 'countable';
 	value: string;
+	item: Item;
 	quantity: number;
 };
 

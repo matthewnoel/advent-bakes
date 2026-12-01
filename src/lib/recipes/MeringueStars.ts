@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 export const MeringueStars: Recipe = {
@@ -6,31 +7,37 @@ export const MeringueStars: Recipe = {
 		{
 			type: 'countable',
 			value: 'room temperature egg whites',
+			item: Item.Egg,
 			quantity: 5
 		},
 		{
 			type: 'volume',
 			value: 'salt',
+			item: Item.Salt,
 			milliliters: 1
 		},
 		{
 			type: 'mass',
 			value: 'sugar',
+			item: Item.Sugar,
 			grams: 250
 		},
 		{
 			type: 'volume',
 			value: 'vanilla extract',
+			item: Item.VanillaExtract,
 			milliliters: 5
 		},
 		{
 			type: 'volume',
 			value: 'almond extract',
+			item: Item.AlmondExtract,
 			milliliters: 2.5
 		},
 		{
 			type: 'countable',
 			value: 'can of edible glitter spray',
+			item: Item.EdibleGlitter,
 			quantity: 1
 		}
 	],

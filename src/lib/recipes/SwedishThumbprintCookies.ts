@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 export const SwedishThumbprintCookies: Recipe = {
@@ -6,46 +7,55 @@ export const SwedishThumbprintCookies: Recipe = {
 		{
 			type: 'mass',
 			value: 'unsalted room temperature butter',
+			item: Item.Butter,
 			grams: 220
 		},
 		{
 			type: 'mass',
 			value: 'sugar',
+			item: Item.Sugar,
 			grams: 100
 		},
 		{
 			type: 'mass',
 			value: 'salt',
+			item: Item.Salt,
 			grams: 1.5
 		},
 		{
 			type: 'countable',
 			value: 'egg yolks',
+			item: Item.Egg,
 			quantity: 2
 		},
 		{
 			type: 'countable',
 			value: 'egg white',
+			item: Item.Egg,
 			quantity: 1
 		},
 		{
 			type: 'volume',
 			value: 'vanilla extract',
+			item: Item.VanillaExtract,
 			milliliters: 5
 		},
 		{
 			type: 'mass',
 			value: 'all-purpose flour',
+			item: Item.AllPurposeFlour,
 			grams: 280
 		},
 		{
 			type: 'mass',
 			value: 'finely chopped almonds',
+			item: Item.Almonds,
 			grams: 100
 		},
 		{
 			type: 'mass',
 			value: 'lingonberry jam',
+			item: Item.LingonberryJam,
 			grams: 100
 		}
 	],

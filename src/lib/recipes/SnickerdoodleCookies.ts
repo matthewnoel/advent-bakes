@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 export const SnickerdoodleCookies: Recipe = {
@@ -6,12 +7,14 @@ export const SnickerdoodleCookies: Recipe = {
 		{
 			type: 'countable',
 			value: 'Crisco bar (shortening)',
+			item: Item.Shortening,
 			quantity: 1
 		},
 		// 1.5 cup sugar
 		{
 			type: 'countable',
 			value: 'eggs',
+			item: Item.Egg,
 			quantity: 2
 		}
 		// 2.75 cup flour

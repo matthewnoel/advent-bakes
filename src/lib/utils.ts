@@ -1,3 +1,6 @@
+import { Allergen, type Recipe } from './recipes/types';
+import { ItemAllergens } from './recipes/ingredients';
+
 export const DECEMBER = 11;
 
 export const getCurrentDate = (mock?: Date) => {
@@ -46,4 +49,9 @@ export const getDaysUntilMenuStart = (currentDate: Date, menuYear: number) => {
 	const menuStartDateTime = menuStartDate.getTime();
 	const currentDateTime = modifiedCurrentDate.getTime();
 	return (menuStartDateTime - currentDateTime) / (1000 * 60 * 60 * 24);
+};
+
+export const getAllergens = (recipe: Recipe): Allergen[] => {
+	const found = new Set(recipe.ingredients.flatMap((i) => ItemAllergens[i.item]));
+	return Object.values(Allergen).filter((a) => found.has(a));
 };
