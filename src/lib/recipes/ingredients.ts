@@ -1,0 +1,63 @@
+import { Allergen } from './types';
+
+export enum Item {
+	AllPurposeFlour = 'all-purpose flour',
+	AlmondExtract = 'almond extract',
+	Almonds = 'almonds',
+	BakingChocolate = 'baking chocolate',
+	BakingPowder = 'baking powder',
+	BakingSoda = 'baking soda',
+	BrownSugar = 'brown sugar',
+	Butter = 'butter',
+	Cinnamon = 'cinnamon',
+	CocoaPowder = 'cocoa powder',
+	DriedCranberries = 'dried cranberries',
+	EdibleGlitter = 'edible glitter',
+	Egg = 'egg',
+	GrapeseedOil = 'grapeseed oil',
+	Lemon = 'lemon',
+	LingonberryJam = 'lingonberry jam',
+	MaltedMilkPowder = 'malted milk powder',
+	MilkChocolateChips = 'milk chocolate chips',
+	OrangeExtract = 'orange extract',
+	PeanutButter = 'peanut butter',
+	Pistachios = 'pistachios',
+	PowderedSugar = 'powdered sugar',
+	Salt = 'salt',
+	SemisweetChocolateChips = 'semisweet chocolate chips',
+	Shortening = 'shortening',
+	Sugar = 'sugar',
+	VanillaExtract = 'vanilla extract'
+}
+
+// Every Item must declare its allergens (even if none) so a recipe's allergen
+// list can be derived from its ingredients without anything slipping through.
+export const ItemAllergens: Record<Item, Allergen[]> = {
+	[Item.AllPurposeFlour]: [Allergen.Wheat],
+	[Item.AlmondExtract]: [Allergen.TreeNuts],
+	[Item.Almonds]: [Allergen.TreeNuts],
+	[Item.BakingChocolate]: [],
+	[Item.BakingPowder]: [],
+	[Item.BakingSoda]: [],
+	[Item.BrownSugar]: [],
+	[Item.Butter]: [Allergen.Milk],
+	[Item.Cinnamon]: [],
+	[Item.CocoaPowder]: [],
+	[Item.DriedCranberries]: [],
+	[Item.EdibleGlitter]: [],
+	[Item.Egg]: [Allergen.Eggs],
+	[Item.GrapeseedOil]: [],
+	[Item.Lemon]: [],
+	[Item.LingonberryJam]: [],
+	[Item.MaltedMilkPowder]: [Allergen.Milk, Allergen.Wheat],
+	[Item.MilkChocolateChips]: [Allergen.Milk, Allergen.Soy],
+	[Item.OrangeExtract]: [],
+	[Item.PeanutButter]: [Allergen.Peanuts],
+	[Item.Pistachios]: [Allergen.TreeNuts],
+	[Item.PowderedSugar]: [],
+	[Item.Salt]: [],
+	[Item.SemisweetChocolateChips]: [Allergen.Milk, Allergen.Soy],
+	[Item.Shortening]: [Allergen.Soy],
+	[Item.Sugar]: [],
+	[Item.VanillaExtract]: []
+};

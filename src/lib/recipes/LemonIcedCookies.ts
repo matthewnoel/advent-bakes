@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 // c.a.b
@@ -7,41 +8,49 @@ export const LemonIcedCookies: Recipe = {
 		{
 			type: 'mass',
 			value: 'all purpose flour',
+			item: Item.AllPurposeFlour,
 			grams: 420
 		},
 		{
 			type: 'mass',
 			value: 'baking soda',
+			item: Item.BakingSoda,
 			grams: 3
 		},
 		{
 			type: 'mass',
 			value: 'salt',
+			item: Item.Salt,
 			grams: 3
 		},
 		{
 			type: 'mass',
 			value: 'room temp unsalted butter',
+			item: Item.Butter,
 			grams: 110
 		},
 		{
 			type: 'mass',
 			value: 'granulated sugar',
+			item: Item.Sugar,
 			grams: 150
 		},
 		{
 			type: 'countable',
 			value: 'egg',
+			item: Item.Egg,
 			quantity: 1
 		},
 		{
 			type: 'volume',
 			value: 'fresh lemon juice',
+			item: Item.Lemon,
 			milliliters: 80
 		},
 		{
 			type: 'countable',
 			value: 'zest of a lemon',
+			item: Item.Lemon,
 			quantity: 2
 		}
 	],

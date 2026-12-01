@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import type { Recipe } from './types';
 
 // c.a.b
@@ -7,6 +8,7 @@ export const PistachioCranberryBiscotti: Recipe = {
 		{
 			type: 'mass',
 			value: 'all purpose flour',
+			item: Item.AllPurposeFlour,
 			grams: 420
 		},
 		// TODO: 2tsp baking powder to mass
@@ -14,36 +16,43 @@ export const PistachioCranberryBiscotti: Recipe = {
 		{
 			type: 'mass',
 			value: 'sugar',
+			item: Item.Sugar,
 			grams: 200
 		},
 		{
 			type: 'countable',
 			value: 'eggs',
+			item: Item.Egg,
 			quantity: 3
 		},
 		{
 			type: 'mass',
 			value: 'melted and slightly cooled unsalted butter',
+			item: Item.Butter,
 			grams: 55
 		},
 		{
 			type: 'volume',
 			value: 'vanilla extract',
+			item: Item.VanillaExtract,
 			milliliters: 5
 		},
 		{
 			type: 'volume',
 			value: 'orange extract',
+			item: Item.OrangeExtract,
 			milliliters: 2.5
 		},
 		{
 			type: 'mass',
 			value: 'coarsely chopped unsalted pistachios',
+			item: Item.Pistachios,
 			grams: 120
 		},
 		{
 			type: 'mass',
 			value: 'coarsely chopped dried cranberries',
+			item: Item.DriedCranberries,
 			grams: 140
 		}
 	],

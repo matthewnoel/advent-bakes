@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 export const DoubleChocolateChewies: Recipe = {
@@ -6,31 +7,37 @@ export const DoubleChocolateChewies: Recipe = {
 		{
 			type: 'mass',
 			value: 'powdered sugar',
+			item: Item.PowderedSugar,
 			grams: 240
 		},
 		{
 			type: 'mass',
 			value: 'unsweetened cocoa powder',
+			item: Item.CocoaPowder,
 			grams: 60
 		},
 		{
 			type: 'mass',
 			value: 'salt',
+			item: Item.Salt,
 			grams: 1
 		},
 		{
 			type: 'countable',
 			value: 'egg whites',
+			item: Item.Egg,
 			quantity: 4
 		},
 		{
 			type: 'volume',
 			value: 'vanilla extract',
+			item: Item.VanillaExtract,
 			milliliters: 6
 		},
 		{
 			type: 'mass',
 			value: 'semisweet chocolate chips',
+			item: Item.SemisweetChocolateChips,
 			grams: 180
 		}
 	],

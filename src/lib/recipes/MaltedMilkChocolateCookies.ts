@@ -1,3 +1,4 @@
+import { Item } from './ingredients';
 import { Sources, type Recipe } from './types';
 
 export const MaltedMilkChocolateCookies: Recipe = {
@@ -6,46 +7,55 @@ export const MaltedMilkChocolateCookies: Recipe = {
 		{
 			type: 'mass',
 			value: 'unsalted room temperature butter',
+			item: Item.Butter,
 			grams: 220
 		},
 		{
 			type: 'mass',
 			value: 'sugar',
+			item: Item.Sugar,
 			grams: 100
 		},
 		{
 			type: 'countable',
 			value: 'egg',
+			item: Item.Egg,
 			quantity: 1
 		},
 		{
 			type: 'volume',
 			value: 'vanilla extract',
+			item: Item.VanillaExtract,
 			milliliters: 7
 		},
 		{
 			type: 'mass',
 			value: 'plain malted milk powder',
+			item: Item.MaltedMilkPowder,
 			grams: 105
 		},
 		{
 			type: 'mass',
 			value: 'salt',
+			item: Item.Salt,
 			grams: 3
 		},
 		{
 			type: 'mass',
 			value: 'all-purpose flour',
+			item: Item.AllPurposeFlour,
 			grams: 280
 		},
 		{
 			type: 'mass',
 			value: 'milk chocolate chips',
+			item: Item.MilkChocolateChips,
 			grams: 230
 		},
 		{
 			type: 'volume',
 			value: 'grape seed oil (flavorless vegetable oil)',
+			item: Item.GrapeseedOil,
 			milliliters: 5
 		}
 	],

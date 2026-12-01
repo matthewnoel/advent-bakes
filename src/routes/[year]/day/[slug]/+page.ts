@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import type { PageLoad } from './$types';
 import { AllMenus } from '$lib/menus';
 import type { Recipe } from '$lib/recipes/types';
+import { getAllergens } from '$lib/utils';
 
 export const load: PageLoad = ({ params }) => {
 	const year = Number(params.year);
@@ -15,6 +16,7 @@ export const load: PageLoad = ({ params }) => {
 	}
 	return {
 		day: params.slug,
-		...recipe
+		...recipe,
+		allergens: getAllergens(recipe)
 	};
 };

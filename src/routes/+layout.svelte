@@ -46,4 +46,9 @@
 		flex-direction: row;
 		justify-content: space-between;
 	}
+	@media print {
+		nav {
+			display: none;
+		}
+	}
 </style>

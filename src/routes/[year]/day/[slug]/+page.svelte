@@ -1,6 +1,8 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import type { Ingredient } from '$lib/recipes/types';
+	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 
 	let { data }: { data: PageData } = $props();
 
@@ -30,6 +32,10 @@
 	<div id="header">
 		<p>Estimated cookie count: {data.estimatedCount}</p>
 
+		{#if data.allergens.length}
+			<p>Contains: {data.allergens.join(', ')}</p>
+		{/if}
+
 		{#if data?.source}
 			{#if data.source.isModified}
 				<p>Modified from: {data.source.value}</p>
@@ -58,6 +64,11 @@
 			{/each}
 		</ol>
 	</div>
+	<p>
+		<a href={resolve('/[year]/day/[slug]/share', { year: page.params.year!, slug: data.day })}
+			>Print share card</a
+		>
+	</p>
 {:else}
 	<p>Recipe not published -- check back later, peek at the code, or just ask Matthew</p>
 {/if}
