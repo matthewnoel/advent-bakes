@@ -10,16 +10,8 @@
 
 <article>
 	<h1>{data.title}</h1>
-	<p class="day">Day {data.day}</p>
-	<p class="prompt">Take one! 🍪</p>
-
-	<svg viewBox="0 0 {data.qrSize} {data.qrSize}" shape-rendering="crispEdges" role="img">
-		<title>QR code linking to the recipe</title>
-		<path d={data.qrPath} />
-	</svg>
-	<p class="caption">Scan for the recipe</p>
-
-	<p class="allergens">
+	<p>Please eat!</p>
+	<p>
 		{#if !data.hasIngredients}
 			Allergens: ask Matthew
 		{:else if data.allergens.length}
@@ -28,43 +20,24 @@
 			Contains no major allergens
 		{/if}
 	</p>
-	<p class="fine-print">Baked in a home kitchen that also handles nuts.</p>
+	<svg viewBox="-4 -4 {data.qrSize + 8} {data.qrSize + 8}" shape-rendering="crispEdges" role="img">
+		<title>QR code linking to the recipe</title>
+		<path d={data.qrPath} />
+	</svg>
+	<p>Scan for the recipe</p>
 </article>
 
 <style>
 	article {
+		width: 2.5in;
+		margin: auto;
 		border: 1px solid black;
-		padding: 1.5rem;
+		padding: 0.25in;
 		text-align: center;
-		break-inside: avoid;
-	}
-
-	h1 {
-		margin: 0;
-	}
-
-	p {
-		margin: 0.25rem 0;
-	}
-
-	.day,
-	.caption,
-	.fine-print {
-		font-size: 0.875rem;
-	}
-
-	.prompt {
-		font-size: 1.5rem;
-		margin: 1rem 0;
 	}
 
 	svg {
-		width: 2in;
-		height: 2in;
-	}
-
-	.allergens {
-		margin-top: 1rem;
-		font-weight: bold;
+		width: 1.25in;
+		height: 1.25in;
 	}
 </style>
