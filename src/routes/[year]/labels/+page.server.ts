@@ -1,9 +1,7 @@
 import { error } from '@sveltejs/kit';
-import type { EntryGenerator, PageServerLoad } from './$types';
-import { AllMenus, MenuYears } from '$lib/menus';
+import type { PageServerLoad } from './$types';
+import { AllMenus } from '$lib/menus';
 import { getLabel } from '$lib/server/label';
-
-export const entries: EntryGenerator = () => MenuYears.map((year) => ({ year: String(year) }));
 
 export const load: PageServerLoad = ({ params, url }) => {
 	const menu = AllMenus[Number(params.year)];

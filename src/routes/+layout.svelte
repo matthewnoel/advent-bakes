@@ -26,12 +26,31 @@
 <main>
 	{@render children()}
 	<nav>
-		{#if page.route.id !== '/'}
-			<a href={resolve('/')}>Home</a>
+		{#if page.route.id === '/[year]/day/[slug]/label'}
+			<a href={resolve('/[year]/labels', { year: page.params.year! })}>All Labels</a>
+			<a
+				href={resolve('/[year]/day/[slug]', {
+					year: page.params.year!,
+					slug: page.params.slug!
+				})}>Recipe</a
+			>
 		{:else}
-			<a href={resolve('/years')}>Previous Years</a>
+			{#if page.route.id !== '/'}
+				<a href={resolve('/')}>Home</a>
+			{:else}
+				<a href={resolve('/years')}>Previous Years</a>
+			{/if}
+			{#if page.route.id === '/[year]/day/[slug]' && page.data.isPublished}
+				<a
+					href={resolve('/[year]/day/[slug]/label', {
+						year: page.params.year!,
+						slug: page.params.slug!
+					})}>Label</a
+				>
+			{:else}
+				<a href="https://github.com/matthewnoel/advent-bakes">Source Code</a>
+			{/if}
 		{/if}
-		<a href="https://github.com/matthewnoel/advent-bakes">Source Code</a>
 	</nav>
 </main>
 
