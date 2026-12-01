@@ -47,6 +47,8 @@
 						slug: page.params.slug!
 					})}>Label</a
 				>
+			{:else if page.route.id === '/[year]/labels'}
+				<a href={resolve('/[year]', { year: page.params.year! })}>Calendar</a>
 			{:else}
 				<a href="https://github.com/matthewnoel/advent-bakes">Source Code</a>
 			{/if}
