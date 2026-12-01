@@ -47,6 +47,9 @@
 		justify-content: space-between;
 	}
 	@media print {
+		main {
+			max-width: none;
+		}
 		nav {
 			display: none;
 		}
