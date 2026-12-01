@@ -21,13 +21,13 @@ export const PeppermintChipCookies: Recipe = {
 			type: 'mass',
 			value: 'salt',
 			item: Item.Salt,
-			grams: 3
+			grams: 5
 		},
 		{
 			type: 'mass',
 			value: 'butter',
 			item: Item.Butter,
-			grams: 227
+			grams: 225
 		},
 		{
 			type: 'mass',
@@ -57,13 +57,13 @@ export const PeppermintChipCookies: Recipe = {
 			type: 'mass',
 			value: 'Ghirardelli peppermint chocolate chunks',
 			item: Item.PeppermintChocolateChunks,
-			grams: 138
+			grams: 140
 		},
 		{
 			type: 'mass',
 			value: 'semi-sweet chocolate chips',
 			item: Item.SemisweetChocolateChips,
-			grams: 138
+			grams: 140
 		}
 	],
 	instructions: [
