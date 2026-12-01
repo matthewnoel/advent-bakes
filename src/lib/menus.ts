@@ -83,7 +83,7 @@ const Menu2025: Menu = {
 };
 
 const Menu2026: Menu = {
-	'1': ChocolateChipCookies,
+	'1': ToBeDecided,
 	'2': PeanutButterCookies,
 	'3': MaltedMilkChocolateCookies,
 	'4': DoubleChocolateChewies,
