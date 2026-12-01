@@ -30,8 +30,6 @@ export enum Item {
 	VanillaExtract = 'vanilla extract'
 }
 
-// Every Item must declare its allergens (even if none) so a recipe's allergen
-// list can be derived from its ingredients without anything slipping through.
 export const ItemAllergens: Record<Item, Allergen[]> = {
 	[Item.AllPurposeFlour]: [Allergen.Wheat],
 	[Item.AlmondExtract]: [Allergen.TreeNuts],

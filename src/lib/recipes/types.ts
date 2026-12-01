@@ -5,7 +5,6 @@ export enum Sources {
 	CookieAdventBook = 'ISBN 978-1-4521-5566-1'
 }
 
-// US "Big 9" major food allergens
 export enum Allergen {
 	Milk = 'Milk',
 	Eggs = 'Eggs',
